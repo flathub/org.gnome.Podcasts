@@ -32,8 +32,8 @@
             "sources" : [
                 {
                     "type" : "archive",
-                    "url" : "https://gitlab.gnome.org/World/podcasts/-/releases/25.3/downloads/gnome-podcasts-25.3.tar.xz",
-                    "sha256" : "fe72a9db6dd53d4c0f43f418abbdde5aa23186c9b6d0f74195cc2114414a600c"
+                    "url" : "https://gitlab.gnome.org/World/podcasts/-/releases/26.0/downloads/gnome-podcasts-26.0.tar.xz",
+                    "sha256" : "33f93b1b8ec33e7c44a61d395eca428fd44662efad773843deb0d46d3e056af7"
                 }
             ]
         }
